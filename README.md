@@ -1,8 +1,15 @@
 <div align="center">
 
-[![Deploy to SadeNet](https://panel.sadenet.tech/deploy-button.svg)](https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md)
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md)
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ilovekego/sila-md)
+<a href="https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md">
+  <img src="https://panel.sadenet.tech/deploy-button-large.svg" width="340" alt="Deploy to SadeNet"/>
+</a>
+
+**Recommended:** deploy on **SadeNet** — 24h free trial, then pay in shillings by the hour with M-Pesa. No card needed.
+
+<sub>Other platforms</sub>
+<br/>
+<a href="https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md"><img src="https://www.herokucdn.com/deploy/button.svg" width="130" alt="Deploy to Heroku"/></a>
+<a href="https://render.com/deploy?repo=https://github.com/ilovekego/sila-md"><img src="https://render.com/images/deploy-to-render-button.svg" width="130" alt="Deploy to Render"/></a>
 
 </div>
 
