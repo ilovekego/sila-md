@@ -1,3 +1,11 @@
+<div align="center">
+
+[![Deploy to SadeNet](https://panel.sadenet.tech/deploy-button.svg)](https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ilovekego/sila-md)
+
+</div>
+
 <!-- Glowing Top Border -->
 <p align="center">
   <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
