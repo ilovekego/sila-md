@@ -9,9 +9,19 @@
 <sub>Other platforms</sub>
 <br/>
 <a href="https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md"><img src="https://www.herokucdn.com/deploy/button.svg" width="130" alt="Deploy to Heroku"/></a>
+<a href="https://railway.com/new/template?template=https://github.com/ilovekego/sila-md"><img src="https://railway.com/button.svg" width="130" alt="Deploy on Railway"/></a>
 <a href="https://render.com/deploy?repo=https://github.com/ilovekego/sila-md"><img src="https://render.com/images/deploy-to-render-button.svg" width="130" alt="Deploy to Render"/></a>
 
 </div>
+
+## Deploy on Railway (same variables as Heroku)
+
+1. Click **Deploy on Railway** above (or New Project → Deploy from GitHub repo → `ilovekego/sila-md`).
+2. Open the service → **Variables** and add `SESSION_ID` with your session id from the pair site. That is the only required variable; every other variable is listed in [`.env.example`](.env.example) with the same names Heroku uses.
+3. Deploy. Railway builds the included `Dockerfile` (Node 24 + ffmpeg), runs `node index.js`, injects `PORT` automatically, and health-checks `/uptime`. First boot installs the bot core and can take a few minutes — do not restart it during that first install.
+4. Optional but recommended: add a **Volume** mounted at `/app/.sila-core` so the session and installed core survive redeploys.
+
+If it crashes, check in this order: `SESSION_ID` is set in Variables (not in code), the deploy used the Dockerfile (Settings → Build), and the logs show `Server listening on port` before any WhatsApp error.
 
 <!-- Glowing Top Border -->
 <p align="center">

@@ -1,7 +1,6 @@
 node_modules
-npm-debug.log
-.git
-.gitignore
+.sila-core
+.sila-keep
+session
 .env
-Dockerfile
-.dockerignore
+*.log

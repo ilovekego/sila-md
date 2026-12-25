@@ -1,9 +1,16 @@
 {
   "name": "sila-md-loader",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "SILA-MD Core Loader",
   "main": "index.js",
-  "engines": { "node": ">=18" },
-  "scripts": { "start": "node index.js" },
-  "dependencies": { "adm-zip": "^0.5.10" }
+  "engines": {
+    "node": "24.x",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  }
 }
