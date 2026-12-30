@@ -51,15 +51,15 @@ Forking first is recommended: deploy from your own copy, and you keep control of
 
 ### 3. Deploy in one click
 
-<a href="https://fork-check-phi.vercel.app/?to=sadenet">
+<a href="https://fork-checker.sila-md.cv/?to=sadenet">
   <img src="https://panel.sadenet.tech/deploy-button-large.svg" width="340" alt="Deploy to SadeNet">
 </a>
 
 **Recommended: SadeNet** — 24h free trial, then pay per hour in shillings with M-Pesa. No card needed.
 
-<a href="https://fork-check-phi.vercel.app/?to=heroku"><img src="https://www.herokucdn.com/deploy/button.svg" width="150" alt="Deploy to Heroku"></a>
-<a href="https://fork-check-phi.vercel.app/?to=railway"><img src="https://railway.com/button.svg" width="150" alt="Deploy on Railway"></a>
-<a href="https://fork-check-phi.vercel.app/?to=render"><img src="https://render.com/images/deploy-to-render-button.svg" width="150" alt="Deploy to Render"></a>
+<a href="https://fork-checker.sila-md.cv/?to=heroku"><img src="https://www.herokucdn.com/deploy/button.svg" width="150" alt="Deploy to Heroku"></a>
+<a href="https://fork-checker.sila-md.cv/?to=railway"><img src="https://railway.com/button.svg" width="150" alt="Deploy on Railway"></a>
+<a href="https://fork-checker.sila-md.cv/?to=render"><img src="https://render.com/images/deploy-to-render-button.svg" width="150" alt="Deploy to Render"></a>
 
 Set `SESSION_ID` in your deployment variables — that is the only required variable. Wait for the app to show as running, then message your number from another phone:
 
@@ -177,7 +177,7 @@ If it crashes, check in this order: `SESSION_ID` is set in Variables (not in cod
 
 **DEPLOY SILA-MD**
 <br>
-<a href="https://fork-check-phi.vercel.app" target="_blank">
+<a href="https://fork-checker.sila-md.cv" target="_blank">
   <img src="https://img.shields.io/badge/DEPLOY%20SILA--MD-100000?style=for-the-badge&logo=heroku&logoColor=white&labelColor=darkgreen&color=darkgreen" alt="DEPLOY SILA-MD"/>
 </a>
 
