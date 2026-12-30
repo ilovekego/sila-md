@@ -1,33 +1,80 @@
-# SILA-MD — WhatsApp Bot with Past Papers (Paper Baileys)
+<div align="center">
+
+# SILA-MD V3
+
+### The WhatsApp Multi-Device bot you talk to like a person
 
 [![WhatsApp Bot](https://img.shields.io/badge/WhatsApp-Bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/ilovekego/sila-md)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Baileys](https://img.shields.io/badge/Baileys-WhatsApp%20Socket-128C7E?style=flat-square)](https://github.com/ilovekego/sila-baileys)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Baileys](https://img.shields.io/badge/Baileys-Multi--Device-128C7E?style=flat-square)](https://github.com/ilovekego/sila-baileys)
 [![Made in Kenya](https://img.shields.io/badge/Made%20in-Kenya-black?style=flat-square)](https://vinniedigitalhub.co.ke)
 [![Stars](https://img.shields.io/github/stars/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/stargazers)
 [![Forks](https://img.shields.io/github/forks/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/network/members)
 
-**SILA-MD is a WhatsApp bot built on Baileys.** Its headline feature is **past papers**: students pick their university, search by unit code, and receive the paper as a PDF document right in the chat — plus AI answers, answer booklets, music and lyrics.
+**Star the repo, fork it, deploy it in one click — your own SILA-MD V3 is running in minutes.**
 
-This repository is the **public loader**. On start it downloads the current bot release from our server, verifies its checksum, installs dependencies on first run, and starts the bot with your session. Updates arrive automatically on restart and your session is preserved. You deploy the loader; the bot core stays maintained by [Vinnie Digital Hub](https://vinniedigitalhub.co.ke).
+</div>
 
-## Quick start
+---
 
-1. **Star this repo** so you can find it again, and **fork it** if you want your own copy to deploy from.
-2. Get your **SESSION_ID**: go to https://sila-md.cv, open Connect, and pair with a pairing code or QR (WhatsApp, Settings, Linked Devices, Link a Device). The session ID is sent to your own WhatsApp number — treat it like a password.
-3. **Deploy** with one click below — SadeNet is recommended (24h free trial, then pay per hour in shillings with M-Pesa, no card needed). Heroku, Railway and Render also work.
-4. Set the `SESSION_ID` environment variable in your deployment. That is the only required variable.
-5. Wait for the app to show as running, then message your number from another phone and search for a paper, for example `CCS 101`.
+## What is SILA-MD V3?
 
-## Supported universities (past papers)
+SILA-MD V3 is the expanded SILA WhatsApp Multi-Device bot by [Vinnie Digital Hub](https://vinniedigitalhub.co.ke). This repository is the **public loader**: on start it downloads the current V3 release from our server, verifies its checksum, installs dependencies on first run, and starts the bot with your session. Updates arrive automatically on restart, and your session is preserved across updates — no re-scanning, no re-deploying.
 
-University of Embu · Meru University of Science and Technology · Murang'a University of Technology · Chuka University · Kirinyaga University
+You deploy the loader. The bot core stays maintained and updated by us.
+
+## Talk to it like a person — the SILA agent
+
+No prefix memorising. Start a message with `SILA` and just say what you want:
+
+```text
+SILA
+SILA help me
+SILA show the menu
+SILA play a song
+SILA set my bot private
+SILA set my profile picture
+SILA block this number
+SILA show statuses not yet viewed
+```
+
+The agent understands the request, asks for missing details ("Which number?"), remembers the conversation for twenty minutes per chat, and runs the real command behind the scenes — then replies in one natural message. Prefix commands still work exactly as before (`.menu`, `.play`, or any prefix the owner configures), with their original replies and branding.
+
+Safety by design: the agent only routes to allowlisted commands in the live registry, owner-only actions keep their original permission checks, and it can never execute arbitrary code.
+
+## Features
+
+- **AI** — chat, answers and coding help in WhatsApp
+- **Downloads** — music, video and media from links, plus lyrics
+- **Past papers** — university past papers by unit code, delivered as PDF (Paper Baileys)
+- **Group tools** — moderation, welcome/goodbye, anti-link, anti-mention, anti-sticker, anti-audio, anti-video, anti-image and anti-call protection
+- **Media tools** — converters, sticker makers, text-to-sticker, effects and fun tools
+- **Football** — fixtures, results and updates
+- **Stalk / lookup** — profile and number lookups
+- **Owner tools** — full bot control: privacy, profile, blocking, status viewing and settings
+- **Five menu styles** with interactive buttons, lists and carousels (native-flow responses route straight back to commands)
+- **Plugin system** — original SILA plugins are the primary command layer, with the complete SILAC command library bundled locally as a fallback, so you get both command families with zero conflicts
+
+## Under the hood
+
+- **WolfSocket** — a single, fast WhatsApp socket implementation powering everything
+- **Command priority** — native SILA plugins win; unmatched commands fall through to the bundled SILAC registry. Nothing is downloaded at runtime for commands
+- **Session that survives** — multi-file credentials are preserved across restarts and updates; scan once, run forever
+- **Auto-updating loader** — checksum-verified releases, dependency install on first boot, crash auto-restart with backoff
+
+## Deploy your own
+
+1. **Star** this repo so you can find it again, and **fork** it if you want your own copy to deploy from.
+2. Get your **SESSION_ID**: go to https://sila-md.cv, open Connect, and pair with a pairing code or QR code (WhatsApp, Settings, Linked Devices, Link a Device). The session ID is sent to your own WhatsApp number — treat it like a password and never share it. One session ID runs in one place only.
+3. **Deploy** with one click below. **SadeNet is recommended**: 24h free trial, then pay per hour in shillings with M-Pesa, no card needed. Heroku, Railway and Render also work.
+4. Set the `SESSION_ID` environment variable in your deployment — that is the only required variable.
+5. Wait for the app to show as running, then message your number from another phone: `SILA show the menu`
 
 ## Related projects
 
-- [Embuni / my-past-papers](https://github.com/ilovekego/my-past-papers) — the past-papers bot loader
-- [sila-baileys](https://github.com/ilovekego/sila-baileys) — our Baileys fork with carousel, list and button helpers
-- [Vinnie Digital Hub](https://vinniedigitalhub.co.ke) — Daraja, WhatsApp bots, eTIMS, school and ISP systems in Kenya
+- [Embuni / my-past-papers](https://github.com/ilovekego/my-past-papers) — university past papers on WhatsApp
+- [sila-baileys](https://github.com/ilovekego/sila-baileys) — our Baileys library with carousel, list and button helpers
+- [Vinnie Digital Hub](https://vinniedigitalhub.co.ke) — M-Pesa Daraja, WhatsApp AI bots, eTIMS, school and ISP systems in Kenya
 - [SadeNet](https://panel.sadenet.tech) — prepaid hosting in shillings, paid by M-Pesa
 
 ---
