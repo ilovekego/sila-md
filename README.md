@@ -29,7 +29,7 @@
 
 ### 1. Pair your number
 
-<a href="https://sila-md.cv">
+<a href="https://sila-md.vinniedigitalhub.co.ke/">
   <img src="https://img.shields.io/badge/PAIR%20CODE%20%2F%20QR-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkgreen" height="40" alt="Get pair code">
 </a>
 
@@ -185,7 +185,7 @@ If it crashes, check in this order: `SESSION_ID` is set in Variables (not in cod
 
 **SESSION PAIR**
 <br>
-<a href="https://sila-session-site.vercel.app/" target="_blank">
+<a href="https://sila-md.vinniedigitalhub.co.ke/" target="_blank">
   <img src="https://img.shields.io/badge/pair%20code-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkgreen" alt="PAIR"/>
 </a>
 
@@ -258,7 +258,7 @@ npm install
 ```
 
 ### 3. Get your session pair code
-Visit the [Session Pair Page](https://sila-session-site.vercel.app/) to generate your WhatsApp session credentials.
+Visit the [Session Pair Page](https://sila-md.vinniedigitalhub.co.ke/) to generate your WhatsApp session credentials.
 
 ### 4. Start the bot
 ```bash
@@ -304,7 +304,7 @@ SILA-MD runs on all major platforms:
 ## 🔗 Links
 
 
-- 🔑 [Get Session Pair Code](https://sila-session-site.vercel.app/)
+- 🔑 [Get Session Pair Code](https://sila-md.vinniedigitalhub.co.ke/)
 - 📦 [Download ZIP](https://github.com/ilovekego/sila-md/archive/refs/heads/main.zip)
 - 🐙 [GitHub Repository](https://github.com/ilovekego/sila-md)
 
