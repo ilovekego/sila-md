@@ -1,27 +1,75 @@
+<p align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
+</p>
+
 <div align="center">
 
-# SILA-MD V3
+<img src="https://i.ibb.co/PGT958sJ/sila.png" width="420" alt="SILA-MD V3 — Vinnie Digital Hub WhatsApp Bot">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=42&pause=1000&color=33ff00&center=true&width=910&height=80&lines=SILA-MD+V3;Talk+to+it+like+a+person;Past+Papers+%7C+AI+%7C+Downloads+%7C+Group+Tools;Made+By+Vinnie+Digital+Hub" alt="SILA-MD V3">
+</a>
 
 ### The WhatsApp Multi-Device bot you talk to like a person
 
-[![WhatsApp Bot](https://img.shields.io/badge/WhatsApp-Bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/ilovekego/sila-md)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Baileys](https://img.shields.io/badge/Baileys-Multi--Device-128C7E?style=flat-square)](https://github.com/ilovekego/sila-baileys)
-[![Made in Kenya](https://img.shields.io/badge/Made%20in-Kenya-black?style=flat-square)](https://vinniedigitalhub.co.ke)
-[![Stars](https://img.shields.io/github/stars/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/stargazers)
-[![Forks](https://img.shields.io/github/forks/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/network/members)
-
-**Star the repo, fork it, deploy it in one click — your own SILA-MD V3 is running in minutes.**
+[![WhatsApp Bot](https://img.shields.io/badge/WhatsApp-Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/ilovekego/sila-md)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Made in Kenya](https://img.shields.io/badge/Made%20in-Kenya-black?style=for-the-badge)](https://vinniedigitalhub.co.ke)
+[![Stars](https://img.shields.io/github/stars/ilovekego/sila-md?style=for-the-badge&color=darkgreen)](https://github.com/ilovekego/sila-md/stargazers)
+[![Forks](https://img.shields.io/github/forks/ilovekego/sila-md?style=for-the-badge&color=darkgreen)](https://github.com/ilovekego/sila-md/network/members)
+[![Repo Size](https://img.shields.io/github/repo-size/ilovekego/sila-md?style=for-the-badge&color=darkgreen)](https://github.com/ilovekego/sila-md)
 
 </div>
 
 ---
 
-## What is SILA-MD V3?
+<div align="center">
 
-SILA-MD V3 is the expanded SILA WhatsApp Multi-Device bot by [Vinnie Digital Hub](https://vinniedigitalhub.co.ke). This repository is the **public loader**: on start it downloads the current V3 release from our server, verifies its checksum, installs dependencies on first run, and starts the bot with your session. Updates arrive automatically on restart, and your session is preserved across updates — no re-scanning, no re-deploying.
+## Get your bot running — 3 steps
 
-You deploy the loader. The bot core stays maintained and updated by us.
+### 1. Pair your number
+
+<a href="https://sila-md.cv">
+  <img src="https://img.shields.io/badge/PAIR%20CODE%20%2F%20QR-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkgreen" height="40" alt="Get pair code">
+</a>
+
+Open the pairing site, connect with a pairing code or QR (WhatsApp, Settings, Linked Devices, Link a Device). Your `SESSION_ID` is sent to your own WhatsApp number. Treat it like a password — never share it.
+
+### 2. Fork and star
+
+<a href="https://github.com/ilovekego/sila-md/fork">
+  <img src="https://img.shields.io/badge/FORK%20REPO-100000?style=for-the-badge&logo=git&logoColor=white&labelColor=1e293b&color=darkgreen" height="40" alt="Fork repo">
+</a>
+<a href="https://github.com/ilovekego/sila-md">
+  <img src="https://img.shields.io/badge/STAR%20REPO-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=darkorange&color=darkgreen" height="40" alt="Star repo">
+</a>
+<a href="https://github.com/ilovekego/sila-md/archive/refs/heads/main.zip">
+  <img src="https://img.shields.io/badge/DOWNLOAD%20ZIP-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkorange&color=darkgreen" height="40" alt="Download ZIP">
+</a>
+
+Forking first is recommended: deploy from your own copy, and you keep control of your deployment.
+
+### 3. Deploy in one click
+
+<a href="https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md">
+  <img src="https://panel.sadenet.tech/deploy-button-large.svg" width="340" alt="Deploy to SadeNet">
+</a>
+
+**Recommended: SadeNet** — 24h free trial, then pay per hour in shillings with M-Pesa. No card needed.
+
+<a href="https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md"><img src="https://www.herokucdn.com/deploy/button.svg" width="150" alt="Deploy to Heroku"></a>
+<a href="https://railway.com/new/template?template=https://github.com/ilovekego/sila-md"><img src="https://railway.com/button.svg" width="150" alt="Deploy on Railway"></a>
+<a href="https://render.com/deploy?repo=https://github.com/ilovekego/sila-md"><img src="https://render.com/images/deploy-to-render-button.svg" width="150" alt="Deploy to Render"></a>
+
+Set `SESSION_ID` in your deployment variables — that is the only required variable. Wait for the app to show as running, then message your number from another phone:
+
+```text
+SILA show the menu
+```
+
+</div>
+
+---
 
 ## Talk to it like a person — the SILA agent
 
@@ -42,33 +90,31 @@ The agent understands the request, asks for missing details ("Which number?"), r
 
 Safety by design: the agent only routes to allowlisted commands in the live registry, owner-only actions keep their original permission checks, and it can never execute arbitrary code.
 
-## Features
+## What SILA-MD V3 does
 
-- **AI** — chat, answers and coding help in WhatsApp
-- **Downloads** — music, video and media from links, plus lyrics
-- **Past papers** — university past papers by unit code, delivered as PDF (Paper Baileys)
-- **Group tools** — moderation, welcome/goodbye, anti-link, anti-mention, anti-sticker, anti-audio, anti-video, anti-image and anti-call protection
-- **Media tools** — converters, sticker makers, text-to-sticker, effects and fun tools
-- **Football** — fixtures, results and updates
-- **Stalk / lookup** — profile and number lookups
-- **Owner tools** — full bot control: privacy, profile, blocking, status viewing and settings
-- **Five menu styles** with interactive buttons, lists and carousels (native-flow responses route straight back to commands)
-- **Plugin system** — original SILA plugins are the primary command layer, with the complete SILAC command library bundled locally as a fallback, so you get both command families with zero conflicts
+| Area | What you get |
+|---|---|
+| Past papers | University past papers by unit code, delivered as PDF in chat (Paper Baileys) |
+| AI | Chat, answers and coding help inside WhatsApp |
+| Downloads | Music, video and media from links, plus lyrics |
+| Groups | Moderation, welcome/goodbye, anti-link, anti-mention, anti-sticker, anti-audio, anti-video, anti-image, anti-call |
+| Media | Converters, sticker makers, text-to-sticker, effects and fun tools |
+| Football | Fixtures, results and updates |
+| Lookup | Profile and number stalk tools |
+| Owner | Privacy, profile, blocking, status viewing and full bot settings |
+| Menus | Five menu styles with interactive buttons, lists and carousels |
 
-## Under the hood
+Supported universities for past papers: University of Embu, Meru University of Science and Technology, Murang'a University of Technology, Chuka University and Kirinyaga University.
+
+## How it works
+
+This repository is the **public loader** for SILA-MD V3. On start it downloads the current V3 release from our server, verifies its checksum, installs dependencies on first run, and starts the bot with your session. Updates arrive automatically on restart and your session is preserved — scan once, run forever.
 
 - **WolfSocket** — a single, fast WhatsApp socket implementation powering everything
-- **Command priority** — native SILA plugins win; unmatched commands fall through to the bundled SILAC registry. Nothing is downloaded at runtime for commands
-- **Session that survives** — multi-file credentials are preserved across restarts and updates; scan once, run forever
-- **Auto-updating loader** — checksum-verified releases, dependency install on first boot, crash auto-restart with backoff
+- **Plugin system first** — original SILA plugins are the primary command layer; the complete SILAC command library is bundled locally as a fallback, so both command families work with zero conflicts and no runtime command downloads
+- **Crash-proof** — auto-restart with backoff, session and dependencies preserved across updates
 
-## Deploy your own
-
-1. **Star** this repo so you can find it again, and **fork** it if you want your own copy to deploy from.
-2. Get your **SESSION_ID**: go to https://sila-md.cv, open Connect, and pair with a pairing code or QR code (WhatsApp, Settings, Linked Devices, Link a Device). The session ID is sent to your own WhatsApp number — treat it like a password and never share it. One session ID runs in one place only.
-3. **Deploy** with one click below. **SadeNet is recommended**: 24h free trial, then pay per hour in shillings with M-Pesa, no card needed. Heroku, Railway and Render also work.
-4. Set the `SESSION_ID` environment variable in your deployment — that is the only required variable.
-5. Wait for the app to show as running, then message your number from another phone: `SILA show the menu`
+You deploy the loader. The bot core stays maintained and updated by [Vinnie Digital Hub](https://vinniedigitalhub.co.ke).
 
 ## Related projects
 
@@ -77,23 +123,17 @@ Safety by design: the agent only routes to allowlisted commands in the live regi
 - [Vinnie Digital Hub](https://vinniedigitalhub.co.ke) — M-Pesa Daraja, WhatsApp AI bots, eTIMS, school and ISP systems in Kenya
 - [SadeNet](https://panel.sadenet.tech) — prepaid hosting in shillings, paid by M-Pesa
 
----
-
 <div align="center">
 
-<a href="https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md">
-  <img src="https://panel.sadenet.tech/deploy-button-large.svg" width="340" alt="Deploy to SadeNet"/>
-</a>
+**Built in Kenya by Vinnie Digital Hub. Star the repo if SILA-MD V3 saved you time.**
 
-**Recommended:** deploy on **SadeNet** — 24h free trial, then pay in shillings by the hour with M-Pesa. No card needed.
-
-<sub>Other platforms</sub>
-<br/>
-<a href="https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md"><img src="https://www.herokucdn.com/deploy/button.svg" width="130" alt="Deploy to Heroku"/></a>
-<a href="https://railway.com/new/template?template=https://github.com/ilovekego/sila-md"><img src="https://railway.com/button.svg" width="130" alt="Deploy on Railway"/></a>
-<a href="https://render.com/deploy?repo=https://github.com/ilovekego/sila-md"><img src="https://render.com/images/deploy-to-render-button.svg" width="130" alt="Deploy to Render"/></a>
+<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
 
 </div>
+
+---
+
+## Deployment guides
 
 ## Deploy on Railway (same variables as Heroku)
 
