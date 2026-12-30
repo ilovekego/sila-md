@@ -51,15 +51,15 @@ Forking first is recommended: deploy from your own copy, and you keep control of
 
 ### 3. Deploy in one click
 
-<a href="https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md">
+<a href="https://fork-check-phi.vercel.app/?to=sadenet">
   <img src="https://panel.sadenet.tech/deploy-button-large.svg" width="340" alt="Deploy to SadeNet">
 </a>
 
 **Recommended: SadeNet** — 24h free trial, then pay per hour in shillings with M-Pesa. No card needed.
 
-<a href="https://heroku.com/deploy?template=https://github.com/ilovekego/sila-md"><img src="https://www.herokucdn.com/deploy/button.svg" width="150" alt="Deploy to Heroku"></a>
-<a href="https://railway.com/new/template?template=https://github.com/ilovekego/sila-md"><img src="https://railway.com/button.svg" width="150" alt="Deploy on Railway"></a>
-<a href="https://render.com/deploy?repo=https://github.com/ilovekego/sila-md"><img src="https://render.com/images/deploy-to-render-button.svg" width="150" alt="Deploy to Render"></a>
+<a href="https://fork-check-phi.vercel.app/?to=heroku"><img src="https://www.herokucdn.com/deploy/button.svg" width="150" alt="Deploy to Heroku"></a>
+<a href="https://fork-check-phi.vercel.app/?to=railway"><img src="https://railway.com/button.svg" width="150" alt="Deploy on Railway"></a>
+<a href="https://fork-check-phi.vercel.app/?to=render"><img src="https://render.com/images/deploy-to-render-button.svg" width="150" alt="Deploy to Render"></a>
 
 Set `SESSION_ID` in your deployment variables — that is the only required variable. Wait for the app to show as running, then message your number from another phone:
 
