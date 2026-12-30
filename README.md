@@ -1,3 +1,37 @@
+# SILA-MD — WhatsApp Bot with Past Papers (Paper Baileys)
+
+[![WhatsApp Bot](https://img.shields.io/badge/WhatsApp-Bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://github.com/ilovekego/sila-md)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Baileys](https://img.shields.io/badge/Baileys-WhatsApp%20Socket-128C7E?style=flat-square)](https://github.com/ilovekego/sila-baileys)
+[![Made in Kenya](https://img.shields.io/badge/Made%20in-Kenya-black?style=flat-square)](https://vinniedigitalhub.co.ke)
+[![Stars](https://img.shields.io/github/stars/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/stargazers)
+[![Forks](https://img.shields.io/github/forks/ilovekego/sila-md?style=flat-square)](https://github.com/ilovekego/sila-md/network/members)
+
+**SILA-MD is a WhatsApp bot built on Baileys.** Its headline feature is **past papers**: students pick their university, search by unit code, and receive the paper as a PDF document right in the chat — plus AI answers, answer booklets, music and lyrics.
+
+This repository is the **public loader**. On start it downloads the current bot release from our server, verifies its checksum, installs dependencies on first run, and starts the bot with your session. Updates arrive automatically on restart and your session is preserved. You deploy the loader; the bot core stays maintained by [Vinnie Digital Hub](https://vinniedigitalhub.co.ke).
+
+## Quick start
+
+1. **Star this repo** so you can find it again, and **fork it** if you want your own copy to deploy from.
+2. Get your **SESSION_ID**: go to https://sila-md.cv, open Connect, and pair with a pairing code or QR (WhatsApp, Settings, Linked Devices, Link a Device). The session ID is sent to your own WhatsApp number — treat it like a password.
+3. **Deploy** with one click below — SadeNet is recommended (24h free trial, then pay per hour in shillings with M-Pesa, no card needed). Heroku, Railway and Render also work.
+4. Set the `SESSION_ID` environment variable in your deployment. That is the only required variable.
+5. Wait for the app to show as running, then message your number from another phone and search for a paper, for example `CCS 101`.
+
+## Supported universities (past papers)
+
+University of Embu · Meru University of Science and Technology · Murang'a University of Technology · Chuka University · Kirinyaga University
+
+## Related projects
+
+- [Embuni / my-past-papers](https://github.com/ilovekego/my-past-papers) — the past-papers bot loader
+- [sila-baileys](https://github.com/ilovekego/sila-baileys) — our Baileys fork with carousel, list and button helpers
+- [Vinnie Digital Hub](https://vinniedigitalhub.co.ke) — Daraja, WhatsApp bots, eTIMS, school and ISP systems in Kenya
+- [SadeNet](https://panel.sadenet.tech) — prepaid hosting in shillings, paid by M-Pesa
+
+---
+
 <div align="center">
 
 <a href="https://panel.sadenet.tech/deploy?repo=https://github.com/ilovekego/sila-md">
